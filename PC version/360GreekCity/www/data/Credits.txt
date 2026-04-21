@@ -1,0 +1,130 @@
+<block:-1,0,10,10,0,center,black>
+If you are looking for assistance in your real life in Greece,
+please check the following:
+
+For immediate help, call 112. Or you can call directly the Police (100),
+Hospital-Health Emergencies (166) and Fire Service (199).
+
+If you are a gender-based violence victim (someone is abusing you) call 15900
+or call the Police.
+ 
+If you are looking for help to find a house, job, education,
+city life activities you can look at Refugee Info (check the latest update)
+or accmr.gr (in English and Greek).
+
+If you speak Greek or English, for employment,
+you can go to your local OAED office (Unemployment Service).
+
+You can also search for the Migrants’ Integration Centre (KEM)
+or the Social Service at the city-area you live.
+
+</block>
+
+<block:-1,0,10,10,0,center>
+Αν αναζητάς βοήθεια στην πραγματική σου ζωή στην Ελλάδα,
+παρακαλούμε κοίταξε τα παρακάτω:
+
+Για άμεση βοήθεια κάλεσε το 112. Διαφορετικά κάλεσε την Αστυνομία (100),
+Νοσοκομεία-Άμεση Βοήθεια (166) ή Πυροσβεστική (199).
+
+Αν είσαι θύμα έμφυλης βίας (κάποιος σε κακοποιεί) κάλεσε το 15900
+ή επικοινώνησε με την αστυνομία.
+
+Αν αναζητάς βοήθεια για να βρεις σπίτι, εκπαίδευση, ζωή στη πόλη,
+εργασία μπορείς να κοιτάξεις στο Refugee Info(έλεγξε πότε έγινε η τελευταία ανανέωση)
+ή στο accmr.gr (ελληνικά-αγγλικά).
+
+Αν μιλάς ελληνικά ή αγγλικά, για εργασία, μπορείς να απευθυνθείς
+και στον ΟΑΕΔ της περιοχής σου.
+
+Μπορείς επίσης να αναζητήσεις το Κέντρο Ένταξης Μεταναστών 
+ή την Κοινωνική Υπηρεσία του Δήμου σου.
+
+</block>
+
+<block:-1,0,10,10,0,center>
+Si vous cherchez de l’aide pour votre vie réelle en Grèce, 
+veuillez consulter les sites suivants :
+
+Pour une aide immédiate, appelez le 112. Sinon, appelez la police (100), 
+les hôpitaux-assistance immédiate (166) ou les pompiers (199).
+
+Si vous êtes victime de violence sexiste (quelqu'un vous maltraite),
+appelez le 15900 ou contactez la police,
+
+Si vous cherchez de l’aide pour trouver un logement, une éducation, une vie en ville, 
+un travail, vous pouvez consulter Refugee Info(vérifiez la date de sa dernière mise à jour) 
+ou accmr.gr (grec-anglais).
+
+Si vous parlez grec ou anglais, pour le travail, vous pouvez également 
+vous adresser à l’OAED (service de chômage) de votre région.
+
+Vous pouvez également vous adresser au centre d’intégration des immigrants 
+ou au service social de votre municipalité.
+
+</block>
+
+
+<block:-1,0,10,10,0,center>
+إذا ما كنت تبحث عن مساعدة في حياتك الحقيقية في اليونان، خذ بعين الإعتبار رجاءً ما يلي
+
+للحصول على مساعدة فورية، اتصل بالرقم 112. أو بإمكانك الاتصال مباشرة بشرطة النجدة على 
+الرقم 100، بعيادات الطوارئ الصحية بالمستشفى على الرقم 166 وبخدمة الإطفاء على الرقم 199
+
+إذا كنت قد وقعت ضحية عنف (شخص ما يقوم يعتدي عليك 
+ويسيء اليك) اتصل فوراً بالرقم 15900 أو اتصل واطلب شرطة النجدة
+
+إذا ما كنت تبحث عن مساعدة للعثور على منزل للإيجار أو وظيفة أو فرصة تعليمية أو عن  
+أنشطة حيوية في المدينة، يمكنك الاطلاع على معلومات اللاجئين (تحقق من زمن آخر تحديث) 
+(باللغتين الإنجليزية واليونانية) accmr.gr أو على الرايط
+
+إذا ما كنت تتحدث ومُلمّ باللغة اليونانية أو الإنجليزية، للبحث عن عمل، يمكنك 
+الذهاب إلى مكتب هيئة التشغيل OAED المحلّي (مكتب خدمة العاطلين عن العمل ومكافحة البطالة)
+
+يمكنك أيضا البحث عن مركز دمج المهاجرين KEM 
+أو الخدمة الاجتماعية في منطقة المدينة التي تقطن فيها
+</block>
+
+<block:-1,0,10,10,0,center>
+اگر به دنبال دریافت کمک در زندگی واقعی خود در یونان هستید، لطفا موارد زیر را بررسی کنید
+
+،100 برای کمک فوری با 112 تماس بگیرید. یا می‌توانید مستقیماً با پلیس  
+اورژانس بیمارستانی-بهداشتی (166) و خدمات آتش‌نشانی (199) تماس بگیرید
+
+اگر قربانی خشونت مبتنی بر جنسیت هستید (کسی از شما سوءاستفاده می‌کند) 
+با 15900 یا پلیس تماس بگیرید
+
+اگر به دنبال دریافت کمک برای یافتن خانه، شغل، تحصیل و 
+پناهجویان فعالیت‌های زندگی شهری هستید، می‌توانید به اطلاعات
+(به زبان انگلیسی و یونانی) مراجعه کنید accmr.gr (آخرین به روز رسانی را بررسی کنید)یا
+
+اگر به زبان یونانی یا انگلیسی صحبت می‌کنید، برای استخدام می‌توانید به دفتر محلی  
+(خدمات بیکاری) مراجعه کنید OAED
+
+همچنین می‌توانید مرکز ادغام مهاجران KEM
+یا خدمات اجتماعی را در محدوده شهری که زندگی می‍کنید جستجو کنید
+
+</block>
+
+<block:-1,0,10,10,0,center,menuTBLogo>
+
+
+This game/application has been created by HumanRights360 and Tenebra Studios.
+
+Contact
+www.humanrights360.org
+
+www.tenebrastudios.com
+
+
+
+
+
+
+
+We would like to thank
+Sohail Haqyar, Ahmad Hazrat
+Mohannad Kanaan & Milo Johnson 
+for their valuable contribution.
+
+</block>

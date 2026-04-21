@@ -1,0 +1,59 @@
+# =====================
+# Build Outputs
+# =====================
+
+# NW.js runtime binaries (PC build wrapper — not source)
+PC version/**/*.dll
+PC version/**/*.exe
+PC version/**/*.dat
+PC version/**/*.bin
+PC version/**/*.pak
+PC version/**/locales/
+PC version/**/swiftshader/
+PC version/**/credits.html
+
+# Android build artifacts (APK/AAB releases)
+SignedAPK/
+UnsigneAAB/
+
+# Android source is a duplicate of PC version/www — ignore to avoid redundancy
+AndroidDep/
+
+# =====================
+# Private Keys & Secrets
+# =====================
+*.jks
+*.pepk
+*.keystore
+*.p12
+
+# =====================
+# OS & Editor
+# =====================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/
+
+# =====================
+# Node / NW.js
+# =====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =====================
+# RPG Maker Save Data
+# =====================
+www/save/
